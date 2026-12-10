@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Hoods HC — Moscow</title>
+<meta name="description" content="Black Hoods HC Moscow — мотоклуб. Support your local Outlaws.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Pirata+One&family=Cormorant+SC:wght@400;500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Ruslan+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ BANNER ============ -->
+<header class="banner" id="banner">
+  <div class="banner__inner">
+    <!-- Левая цепь -->
+    <svg class="chain chain--left" viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true">
+      <use href="#chain-vertical"/>
+    </svg>
+    <!-- Правая цепь -->
+    <svg class="chain chain--right" viewBox="0 0 60 400" preserveAspectRatio="none" aria-hidden="true">
+      <use href="#chain-vertical"/>
+    </svg>
+
+    <!-- SVG-определения: звено цепи -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <g id="chain-vertical">
+          <!-- вертикальная цепь из 10 звеньев -->
+          <g fill="none" stroke="#9a9a9a" stroke-width="2.2">
+            <ellipse cx="30" cy="20" rx="9" ry="14"/>
+            <ellipse cx="30" cy="60" rx="9" ry="14"/>
+            <ellipse cx="30" cy="100" rx="9" ry="14"/>
+            <ellipse cx="30" cy="140" rx="9" ry="14"/>
+            <ellipse cx="30" cy="180" rx="9" ry="14"/>
+            <ellipse cx="30" cy="220" rx="9" ry="14"/>
+            <ellipse cx="30" cy="260" rx="9" ry="14"/>
+            <ellipse cx="30" cy="300" rx="9" ry="14"/>
+            <ellipse cx="30" cy="340" rx="9" ry="14"/>
+            <ellipse cx="30" cy="380" rx="9" ry="14"/>
+          </g>
+          <g fill="none" stroke="#cfcfcf" stroke-width="1">
+            <ellipse cx="30" cy="20" rx="9" ry="14"/>
+            <ellipse cx="30" cy="60" rx="9" ry="14"/>
+            <ellipse cx="30" cy="100" rx="9" ry="14"/>
+            <ellipse cx="30" cy="140" rx="9" ry="14"/>
+            <ellipse cx="30" cy="180" rx="9" ry="14"/>
+            <ellipse cx="30" cy="220" rx="9" ry="14"/>
+            <ellipse cx="30" cy="260" rx="9" ry="14"/>
+            <ellipse cx="30" cy="300" rx="9" ry="14"/>
+            <ellipse cx="30" cy="340" rx="9" ry="14"/>
+            <ellipse cx="30" cy="380" rx="9" ry="14"/>
+          </g>
+        </g>
+        <g id="laurel-left">
+          <path d="M120,10 C60,40 30,90 30,150 C30,210 60,260 120,290" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+          <g fill="#9a9a9a" opacity="0.85">
+            <ellipse cx="95" cy="35" rx="14" ry="5" transform="rotate(-30 95 35)"/>
+            <ellipse cx="75" cy="65" rx="14" ry="5" transform="rotate(-40 75 65)"/>
+            <ellipse cx="58" cy="100" rx="14" ry="5" transform="rotate(-55 58 100)"/>
+            <ellipse cx="48" cy="140" rx="14" ry="5" transform="rotate(-75 48 140)"/>
+            <ellipse cx="48" cy="180" rx="14" ry="5" transform="rotate(75 48 180)"/>
+            <ellipse cx="58" cy="220" rx="14" ry="5" transform="rotate(55 58 220)"/>
+            <ellipse cx="75" cy="255" rx="14" ry="5" transform="rotate(40 75 255)"/>
+            <ellipse cx="95" cy="285" rx="14" ry="5" transform="rotate(30 95 285)"/>
+          </g>
+        </g>
+      </defs>
+    </svg>
+
+    <!-- Лавровые ветви по бокам эмблемы -->
+    <svg class="laurel laurel--left" viewBox="0 0 130 300" aria-hidden="true"><use href="#laurel-left"/></svg>
+    <svg class="laurel laurel--right" viewBox="0 0 130 300" aria-hidden="true" style="transform:scaleX(-1)"><use href="#laurel-left"/></svg>
+
+    <!-- Композиция: верхняя дуга + эмблема + нижняя дуга -->
+    <div class="banner__composition">
+      <svg class="banner__arc" viewBox="0 0 700 760" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <!-- верхняя дуга (выпуклая вверх): пик на y≈50 -->
+          <path id="arcTop" d="M 50,430 Q 350,-330 650,430" fill="none"/>
+          <!-- нижняя дуга (выпуклая вниз): пик на y≈720 -->
+          <path id="arcBottom" d="M 80,380 Q 350,1060 620,380" fill="none"/>
+        </defs>
+        <text class="arc-text arc-text--top">
+          <textPath href="#arcTop" startOffset="50%" text-anchor="middle">Black Hoods HC</textPath>
+        </text>
+        <text class="arc-text arc-text--bottom">
+          <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">Moscow</textPath>
+        </text>
+      </svg>
+      <div class="banner__emblem-wrap">
+        <img src="images/emblem.png" alt="Эмблема Black Hoods HC" class="banner__emblem">
+      </div>
+    </div>
+
+    <p class="banner__tagline">Support your local Outlaws</p>
+  </div>
+</header>
+
+<!-- ============ NAVIGATION ============ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <button class="nav__burger" id="burger" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__list" id="navList">
+      <li><a href="#about"    class="nav__link" data-route="about">О КЛУБЕ</a></li>
+      <li><a href="#news"     class="nav__link" data-route="news">НОВОСТИ</a></li>
+      <li><a href="#events"   class="nav__link" data-route="events">МЕРОПРИЯТИЯ</a></li>
+      <li><a href="#members"  class="nav__link" data-route="members">СОСТАВ</a></li>
+      <li><a href="#rides"    class="nav__link" data-route="rides">НАШИ РЕЙДЫ</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ MAIN (контент меняется здесь) ============ -->
+<main id="main" class="main"></main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__top">
+      <img src="images/knuckles-28.png" alt="Knuckles HC" class="footer__knuckles">
+      <img src="images/support.jpg" alt="Support your local Outlaws" class="footer__support">
+      <div class="footer__contacts">
+        <h3 class="footer__title">Контакты</h3>
+        <p class="footer__line">Москва, Россия</p>
+        <p class="footer__line">Клубный дом: [адрес]</p>
+        <p class="footer__line">Телефон: [+7 (XXX) XXX-XX-XX]</p>
+        <p class="footer__line">E-mail: [info@blackhoodshc.ru]</p>
+        <p class="footer__line">Встречи: [каждая первая суббота месяца, 19:00]</p>
+      </div>
+    </div>
+    <div class="footer__rule"></div>
+    <p class="footer__note">Support your local Outlaws. Black Hoods HC — Moscow. Все права защищены [Год].</p>
+
+    <!-- Подпись автора -->
+    <div class="signature">
+      <span class="signature__line"></span>
+      <span class="signature__text">
+        <span class="signature__crafted">Crafted by</span>
+        <span class="signature__author">Игорь Индикатор</span>
+      </span>
+      <span class="signature__line"></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">&times;</button>
+  <img class="lightbox__img" id="lightboxImg" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
